@@ -3,11 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Mi vida</title>
-
+<title>Pastelería América</title>
 <style>
-
 * {
     margin: 0;
     padding: 0;
@@ -20,6 +17,7 @@ body {
     color: #51382d;
 }
 
+/* ENCABEZADO */
 header {
     background: #f0d6c5;
     padding: 22px;
@@ -32,6 +30,8 @@ header {
     color: #78452e;
     margin-bottom: 18px;
 }
+
+/* MENU */
 nav {
     display: flex;
     justify-content: center;
@@ -54,6 +54,7 @@ nav button:hover {
     background: #bd7772;
 }
 
+/* PANTALLAS */
 .pantalla {
     display: none;
     min-height: 75vh;
@@ -83,6 +84,8 @@ h2 {
     line-height: 1.8;
     color: #755d50;
 }
+
+/* PORTADA */
 .portada {
     background: linear-gradient(120deg, #f5dfcd, #e8b9a9);
     padding: 45px;
@@ -115,6 +118,8 @@ h2 {
     border-radius: 20px;
     border: 5px solid white;
 }
+
+/* BOTONES */
 .boton {
     display: inline-block;
     background: #80513b;
@@ -133,6 +138,8 @@ h2 {
     background: #bd7772;
     transform: translateY(-2px);
 }
+
+/* CATALOGO */
 .catalogo {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -198,6 +205,8 @@ h2 {
 .pastel:hover .informacion {
     opacity: 1;
 }
+
+/* TABLA */
 .tabla-contenedor {
     overflow-x: auto;
 }
@@ -222,6 +231,8 @@ th, td {
 tr:nth-child(even) {
     background: #f8e9df;
 }
+
+/* PROMOCIONES */
 .tarjeta-promo {
     background: #f5dfd0;
     padding: 40px;
@@ -241,6 +252,7 @@ tr:nth-child(even) {
     line-height: 1.8;
 }
 
+/* FORMULARIO */
 form {
     background: #fffaf5;
     max-width: 650px;
@@ -275,6 +287,8 @@ textarea {
 form button {
     width: 100%;
 }
+
+/* TICKET */
 .ticket {
     max-width: 550px;
     margin: 30px auto;
@@ -305,11 +319,14 @@ form button {
     color: #633b2c;
 }
 
+/* MULTIMEDIA */
 .video {
     width: 100%;
     max-width: 650px;
     border-radius: 20px;
 }
+
+/* PIE DE PAGINA */
 footer {
     background: #51382d;
     color: white;
@@ -317,6 +334,8 @@ footer {
     padding: 30px;
     line-height: 2;
 }
+
+/* RESPONSIVE */
 @media(max-width: 850px) {
     .catalogo {
         grid-template-columns: repeat(2, 1fr);
@@ -358,231 +377,366 @@ footer {
         padding: 20px;
     }
 }
-@media print {
-    body * {
-        visibility: hidden;
-    }
-
-    #ticket, #ticket * {
-        visibility: visible;
-    }
-
-    #ticket {
-        position: absolute;
-        left: 0;
-        top: 0;
-        width: 100%;
-        box-shadow: none;
-    }
-
-    #ticket button {
-        display: none;
-    }
-}
-
 </style>
 </head>
 
 <body>
 <header>
-    <div class="logo"> MI P`POR</div>
+
+    <div class="logo"> Pastelería América</div>
 
     <nav>
         <button onclick="mostrar('inicio')">Inicio</button>
-        <button onclick="mostrar('nosotros')">Nosotras en cada universo</button>
-        <button onclick="mostrar('catalogo')">simplemente tu</button>
-        <button onclick="mostrar('precios')">Por ti</button>
-        <button onclick="mostrar('promociones')">Tu y yo ♥</button>
+        <button onclick="mostrar('nosotros')">Nosotros</button>
+        <button onclick="mostrar('catalogo')">Catálogo</button>
+        <button onclick="mostrar('precios')">Precios</button>
+        <button onclick="mostrar('promociones')">Promociones</button>
+        <button onclick="mostrar('compra')">Comprar</button>
+        <button onclick="mostrar('multimedia')">Multimedia</button>
     </nav>
 
 </header>
+
+<!-- INICIO -->
 <section class="pantalla activa" id="inicio">
 
     <div class="portada">
 
         <div class="portada-texto">
 
-              <h2>Feliz primer mes amor ♥</h2>
+            <h2>El sabor de tus mejores momentos</h2>
 
-            <p>Hoy hace un mes, me hiciste la mujer mas feliz ♥</p>
+            <p>
+                Bienvenido a Pastelería América.
+                Tenemos deliciosos pasteles para acompañar
+                tus cumpleaños, reuniones y celebraciones.
+                Descubre nuestros diferentes sabores.
+            </p>
 
             <button class="boton"
-                    onclick="mostrar('tu')">
-                Mi niña hermosa 
+                    onclick="mostrar('catalogo')">
+                Conocer pasteles
             </button>
 
         </div>
 
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjbdMHWIdzJdlvy2NM9sfxHRtOPI3aSE9pEHj-vln1IEnEcHt9xP4UHWuu&s=10">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85"
+             alt="Pastel de chocolate">
 
     </div>
 
 </section>
 
+<!-- NOSOTROS -->
 <section class="pantalla" id="nosotros">
-    <h2>Nosotras</h2>
-    <p class="descripcion">Desde que apareciste en mi vida amor, me has hecho la mujer mas feliz de todo el mundo, cada que los veo, me acuerdo de nosotras♥
-    </p>
-    <h3>Nuestra historia</h3>
+
+    <h2>Sobre nosotros</h2>
+
     <p class="descripcion">
-        • comienza<br>
-        • apartir de aqui<br>
-        • cada dia<br>
-        • me decicare a amarte<br>
-        • y que sientas<br>
-        • cuanto te amo ♥
+        En Pastelería América nos dedicamos a ofrecer
+        deliciosos pasteles para todo tipo de ocasiones.
+        Queremos que cada celebración tenga un sabor especial
+        y que nuestros clientes encuentren su pastel favorito.
     </p>
-    <p>Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia Te amo cada dia
-                <br><br>
-        <img src="https://i.pinimg.com/736x/8c/49/1e/8c491e7aa5d86985b941a9679a9d5289.jpg"
-             width="250"
-             height="250">
-    </p> 
+
+    <h3>Nuestros productos</h3>
+
+    <p class="descripcion">
+        • Pasteles de chocolate.<br>
+        • Pasteles de fresa.<br>
+        • Pasteles de vainilla.<br>
+        • Pasteles de tres leches.<br>
+        • Pasteles de cumpleaños.<br>
+        • Pasteles para celebraciones.
+    </p>
 
 </section>
+
+<!-- CATALOGO -->
 <section class="pantalla" id="catalogo">
 
-    <h2>Como somos nosotras</h2>
+    <h2>Nuestro catálogo</h2>
 
     <p class="descripcion">
-        Te amare cada dia que me lo permitas amor
+        Pasa el mouse sobre las imágenes para conocer
+        nuestros pasteles y sus precios.
     </p>
 
     <div class="catalogo">
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/736x/32/fe/54/32fe5457ddde6f20241bcf10764755f4.jpg" alt="Chocolate">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Chocolate">
             <div class="informacion">
-                <h3>Somos como el minsung</h3>
-                <p>Por que asi como lee know no puede vivir sin han, yo no puedo vivir sin ti</p>
-                <div class="precio">Muaa</div>
+                <h3>Pastel de Chocolate</h3>
+                <p>Bizcocho de chocolate con cobertura cremosa.</p>
+                <div class="precio">$350 MXN</div>
+                <button class="boton" onclick="comprar('Pastel de Chocolate')">Comprar</button>
             </div>
         </div>
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/736x/7b/78/d7/7b78d72c9960e17fc60d344e5e2dd250.jpg">
+            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=700&q=80" alt="Cumpleaños">
             <div class="informacion">
-                <h3>Somos como duang y qin</h3>
-                <p>Por que cada dia yo me dedicare a enamorarte como duang a qin<3</p>
-                <div class="precio">My love</div>
+                <h3>Pastel de Cumpleaños</h3>
+                <p>Ideal para festejar momentos especiales.</p>
+                <div class="precio">$420 MXN</div>
+                <button class="boton" onclick="comprar('Pastel de Cumpleaños')">Comprar</button>
             </div>
         </div>
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/736x/ca/ed/66/caed663c3727df3f1c6dc914f28b5a2c.jpg">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Fresa">
             <div class="informacion">
-                <h3>Nuestras citas seran asi</h3>
-                <p>Un dia seremos asi amor</p>
-                <div class="precio">Te lo prometo</div>
+                <h3>Pastel de Fresa</h3>
+                <p>Delicioso pastel con fruta fresca.</p>
+                <div class="precio">$380 MXN</div>
+                <button class="boton" onclick="comprar('Pastel de Fresa')">Comprar</button>
             </div>
         </div>
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/1200x/9d/b2/f0/9db2f0cfcb2d9ed3abebc632f2ba6b50.jpg">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80" alt="Red Velvet">
             <div class="informacion">
-                <h3>Desearia poder estar asi</h3>
-                <p>Estoy segura que tus abrazos seran los mas calidos</p>
-                <div class="precio">Te amo</div>
+                <h3>Pastel Extra chocolate</h3>
+                <p>Bizcocho rojo con cobertura cremosa.</p>
+                <div class="precio">$400 MXN</div>
+                <button class="boton" onclick="comprar('Pastel Red Velvet')">Comprar</button>
             </div>
         </div>
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/736x/a2/27/99/a227991e98e8b6445a8dd9cb150f0319.jpg">
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=700&q=80" alt="Tres leches">
             <div class="informacion">
-                <h3>Somos el chanmin</h3>
-                <p>Por que asi como chan cuida a minnie yo te cuidare</p>
-                <div class="precio">Mi pequeña estella</div>
+                <h3>Pastel Tres Leches</h3>
+                <p>Esponjoso y perfecto para compartir.</p>
+                <div class="precio">$390 MXN</div>
+                <button class="boton" onclick="comprar('Pastel Tres Leches')">Comprar</button>
             </div>
         </div>
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/736x/27/7b/30/277b30d405c68e9579e91f0227ea0e27.jpg">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=80" alt="Vainilla">
             <div class="informacion">
-                <h3>Nosotras por nuestras personalidades</h3>
-                <p>Somos muy diferentes que nos complementamos</p>
-                <div class="precio"><3</div>
+                <h3>Pastel de Vainilla</h3>
+                <p>Un sabor clásico, suave y delicioso.</p>
+                <div class="precio">$320 MXN</div>
+                <button class="boton" onclick="comprar('Pastel de Vainilla')">Comprar</button>
             </div>
         </div>
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/736x/ab/bf/47/abbf4728f427ee1082d7d04d391008ea.jpg">
+            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=80" alt="Queso">
             <div class="informacion">
-                <h3>Prometo darte un beso</h3>
-                <p>Cuando al fin te pueda verte dare los que quieras</p>
-                <div class="precio">Mi niña linda</div>
+                <h3>Pastel de Queso</h3>
+                <p>Una opción cremosa y deliciosa.</p>
+                <div class="precio">$360 MXN</div>
+                <button class="boton" onclick="comprar('Pastel de Queso')">Comprar</button>
             </div>
         </div>
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/736x/3b/d4/f4/3bd4f4bca55e202461eb35af03b4f544.jpg">
+            <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=700&q=80" alt="Frutas">
             <div class="informacion">
-                <h3>Somos como Aya y Mitsuki </h3>
-                <p>Por que asi como ellas, quiero compartir todo contigo y que solo seas tu</p>
-                <div class="precio"><i>You is my heart</i></div>
+                <h3>Pastel de Frutas</h3>
+                <p>Combinación de crema y frutas.</p>
+                <div class="precio">$410 MXN</div>
+                <button class="boton" onclick="comprar('Pastel de Frutas')">Comprar</button>
             </div>
         </div>
 
         <div class="pastel">
-            <img src="https://i.pinimg.com/1200x/30/99/5f/30995f32996ddbc4ce6a38b2515e88c7.jpg">
+            <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=700&q=80" alt="Celebración">
             <div class="informacion">
-                <h3>Te amo como emi a bonnie</h3>
-                <p>Por que no importa el universo siempre seras tu</p>
-                <div class="precio">You are my reason.</div>
+                <h3>Pastel de Celebración</h3>
+                <p>Perfecto para reuniones especiales.</p>
+                <div class="precio">$450 MXN</div>
+                <button class="boton" onclick="comprar('Pastel de Celebración')">Comprar</button>
             </div>
         </div>
 
     </div>
 
 </section>
+
+<!-- PRECIOS -->
 <section class="pantalla" id="precios">
 
-    <h2>Lista de cosas que amo de ti <3</h2>
+    <h2>Lista de precios</h2>
 
     <p class="descripcion">
-        Son algunas de todas por las que te amo
+        Consulta los precios de nuestros pasteles.
     </p>
 
     <div class="tabla-contenedor">
 
         <table>
             <tr>
-                <th>♥ TE AMO POR UNA Y MIL RAZONES ♥</th>
+                <th>Pastel</th>
+                <th>Tamaño</th>
+                <th>Precio</th>
             </tr>
 
-            <tr><td>Te amo por la forma en que hablas</td></tr>
-            <tr><td>Amo tus lindos ojos que parecen dos hermosas estrellas</td></tr>
-            <tr><td>Te amo por que desde el dia uno me hiciste sentir comoda</td></tr>
-            <tr><td>Amo tu hermosa voz</td></tr>
-            <tr><td>Te amo por que desde que te conoci conectamos</td></tr>
-            <tr><td>Amo tu sentido del humor y como siempre me sacas una sonrisa</td></tr>
-            <tr><td>Te amo por que nunca me haces sentir mal</td></tr>
-            <tr><td>Amo tu forma tan unica de ser</td></tr>
-            <tr><td>Te amo por que siempre has sido tu <3</td></tr>
+            <tr><td>Chocolate</td><td>Mediano</td><td>$350</td></tr>
+            <tr><td>Cumpleaños</td><td>Grande</td><td>$420</td></tr>
+            <tr><td>Fresa</td><td>Mediano</td><td>$380</td></tr>
+            <tr><td>Red Velvet</td><td>Grande</td><td>$400</td></tr>
+            <tr><td>Tres Leches</td><td>Mediano</td><td>$390</td></tr>
+            <tr><td>Vainilla</td><td>Mediano</td><td>$320</td></tr>
+            <tr><td>Queso</td><td>Mediano</td><td>$360</td></tr>
+            <tr><td>Frutas</td><td>Grande</td><td>$410</td></tr>
+            <tr><td>Celebración</td><td>Grande</td><td>$450</td></tr>
         </table>
 
     </div>
 
 </section>
+
+<!-- PROMOCIONES -->
 <section class="pantalla" id="promociones">
 
-    <h2>Estoy segura que me enamoraria de ti en cada universo</h2>
+    <h2>Promociones especiales</h2>
 
     <div class="tarjeta-promo">
 
-        <h3>Sabes por que te amo?</h3>
+        <h3>¡Endulza tus celebraciones!</h3>
 
-        <p>Te amo por que desde que te conoci supe que serias tu, por que desde el inicio me senti comoda contigo, por que gracias a ti soy la mujer mas feliz del mundo, por que apesar de nunca haberte visto en persona me has enamorado, cada dia despertando y sabiendo que tu eres mi novia me hace tan feliz, de verdad amor eres mi maxima felicidad.
+        <p>
+            Disfruta de nuestra promoción de ejemplo:
+            recibe un 10% de descuento en tu compra.
+        </p>
+
+        <button class="boton" onclick="mostrar('compra')">
+            Ir a comprar
+        </button>
+
+    </div>
+
+</section>
+
+<!-- COMPRA -->
+<section class="pantalla" id="compra">
+
+    <h2>Menú de compra</h2>
+
+    <p class="descripcion">
+        Completa tus datos para realizar tu pedido.
+    </p>
+
+    <form id="formulario">
+
+        <label>Nombre del cliente:</label>
+        <input type="text" id="nombre"
+               placeholder="Escribe tu nombre" required>
+
+        <label>Selecciona tu pastel:</label>
+
+        <select id="producto" required>
+            <option value="" data-precio="0">Elige un pastel</option>
+            <option value="Pastel de Chocolate" data-precio="350">Pastel de Chocolate - $350</option>
+            <option value="Pastel de Cumpleaños" data-precio="420">Pastel de Cumpleaños - $420</option>
+            <option value="Pastel de Fresa" data-precio="380">Pastel de Fresa - $380</option>
+            <option value="Pastel Red Velvet" data-precio="400">Pastel Red Velvet - $400</option>
+            <option value="Pastel Tres Leches" data-precio="390">Pastel Tres Leches - $390</option>
+            <option value="Pastel de Vainilla" data-precio="320">Pastel de Vainilla - $320</option>
+            <option value="Pastel de Queso" data-precio="360">Pastel de Queso - $360</option>
+            <option value="Pastel de Frutas" data-precio="410">Pastel de Frutas - $410</option>
+            <option value="Pastel de Celebración" data-precio="450">Pastel de Celebración - $450</option>
+        </select>
+
+        <label>Tamaño:</label>
+
+        <select id="tamano" required>
+            <option value="" data-multiplicador="0">Selecciona tamaño</option>
+            <option value="Chico" data-multiplicador="0.75">Chico</option>
+            <option value="Mediano" data-multiplicador="1">Mediano</option>
+            <option value="Grande" data-multiplicador="1.3">Grande</option>
+        </select>
+
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad"
+               min="1" max="20" value="1" required>
+
+        <label>Fecha de entrega:</label>
+        <input type="date" id="fecha" required>
+
+        <label>Decoración o mensaje:</label>
+        <textarea id="decoracion" rows="3"
+                  placeholder="Escribe los detalles"></textarea>
+
+        <button type="submit" class="boton">
+            Enviar pedido
+        </button>
+
+    </form>
+
+</section>
+
+<!-- TICKET -->
+<section class="pantalla" id="ticketPantalla">
+
+    <div class="ticket" id="ticket">
+
+        <h2> Pastelería América</h2>
+        <h3>TICKET DE COMPRA</h3>
+
+        <p style="text-align:center">
+            ¡Gracias por tu compra!
+        </p>
+
+        <hr>
+
+        <p><b>Cliente:</b> <span id="tNombre"></span></p>
+        <p><b>Producto:</b> <span id="tProducto"></span></p>
+        <p><b>Tamaño:</b> <span id="tTamano"></span></p>
+        <p><b>Cantidad:</b> <span id="tCantidad"></span></p>
+        <p><b>Precio por pastel:</b> $<span id="tPrecio"></span> MXN</p>
+        <p><b>Fecha de entrega:</b> <span id="tFecha"></span></p>
+        <p><b>Decoración:</b> <span id="tDecoracion"></span></p>
+
+        <hr>
+
+        <h3 class="total">
+            TOTAL A PAGAR: $<span id="tTotal"></span> MXN
+        </h3>
+
+        <p style="text-align:center; margin:15px">
+            ¡Esperamos que disfrutes tu pastel!
         </p>
     </div>
+
+    <button class="boton" onclick="mostrar('inicio')">
+        Regresar al inicio
+    </button>
+
+</section>
+
+<!-- MULTIMEDIA -->
+<section class="pantalla" id="multimedia">
+
+    <h2>Conoce nuestro mundo dulce</h2>
+
+    <p class="descripcion">
+        Disfruta de este video de ejemplo.
+    </p>
+
+    <video class="video" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+                type="video/mp4">
+        Tu navegador no puede reproducir este video.
+    </video>
 
 </section>
 <footer>
 
-    <h2 style="color:#f4d2b6"> Nuestro mes ♥</h2>
+    <h2 style="color:#f4d2b6"> Pastelería América</h2>
 
-    <p>Tu compañia son mis mejores momentos.</p>
+    <p>El sabor que acompaña tus mejores momentos.</p>
+
+    <p>© 2026 Pastelería América</p>
 
 </footer>
+
+<!-- CAMBIAR DE PANTALLA Y GENERAR TICKET -->
 <script>
 const mostrar = (id) => {
 
@@ -594,6 +748,52 @@ const mostrar = (id) => {
 
     document.getElementById(id).classList.add("activa");
 };
+const comprar = (nombrePastel) => {
+
+    mostrar("compra");
+
+    document.getElementById("producto").value = nombrePastel;
+};
+
+// GENERAR TICKET
+document.getElementById("formulario").addEventListener("submit", (evento) => {
+
+    evento.preventDefault();
+
+    const nombre = document.getElementById("nombre").value;
+    const producto = document.getElementById("producto");
+    const tamano = document.getElementById("tamano");
+    const cantidad = Number(document.getElementById("cantidad").value);
+    const fecha = document.getElementById("fecha").value;
+    const decoracion = document.getElementById("decoracion").value;
+
+    const precioBase = Number(
+        producto.options[producto.selectedIndex].dataset.precio
+    );
+
+    const multiplicador = Number(
+        tamano.options[tamano.selectedIndex].dataset.multiplicador
+    );
+
+    const precioFinal = Number((precioBase * multiplicador).toFixed(0));
+
+    const total = precioFinal * cantidad;
+
+    document.getElementById("tNombre").textContent = nombre;
+    document.getElementById("tProducto").textContent = producto.value;
+    document.getElementById("tTamano").textContent = tamano.value;
+    document.getElementById("tCantidad").textContent = cantidad;
+    document.getElementById("tPrecio").textContent = precioFinal;
+    document.getElementById("tFecha").textContent = fecha;
+
+    document.getElementById("tDecoracion").textContent =
+        decoracion || "Sin decoración adicional";
+
+    document.getElementById("tTotal").textContent = total;
+
+    mostrar("ticketPantalla");
+
+});
 
 </script>
 
